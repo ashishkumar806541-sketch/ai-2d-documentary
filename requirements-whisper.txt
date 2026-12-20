@@ -1,0 +1,2 @@
+# Optional: exact word-level voice sync
+faster-whisper>=1.0
