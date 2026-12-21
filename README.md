@@ -1,4 +1,4 @@
-# SecretDoc 33 Video Factory
+# AI 2D Documentary Video Factory — Faceless YouTube Channel with Claude Code
 
 Topic batao, minutes batao — Claude research karega, script banayega.
 Script approve karke voiceover audio do — final rendered video milega.
@@ -82,7 +82,7 @@ projects/<slug>/
 
 Default render me **built-in animated motion graphics** aate hain: counter,
 ledger, chart, timeline, document stamp, comparison, route map, checklist —
-black-gold SecretDoc style me, har scene me movement, Roman Hinglish
+colourful 2D animation scenes me (black-gold sirf logo/banner/thumbnail), har scene me movement, Roman Hinglish
 subtitles ke saath. Ye Paisa Decode / Imagine How wale mechanism-explainer
 style ke liye bana hai.
 
@@ -114,3 +114,7 @@ python scripts/render_video.py demo --preview
 - `CLAUDE.md` — Claude ke poore niyam aur workflow
 - `docs/SCENE_TYPES.md` — har scene type ka format
 - `docs/TROUBLESHOOTING.md` — aam problems aur fix
+
+## Keywords
+
+AI documentary, 2D animation documentary, faceless YouTube channel, Google Flow, Claude Code, ElevenLabs voiceover, Hinglish documentary, animated documentary video maker, YouTube automation.

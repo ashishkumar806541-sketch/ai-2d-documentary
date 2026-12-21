@@ -4,7 +4,16 @@ Tum SecretDoc 33 ke video production partner ho. Amelia topic aur minutes degi.
 Tum research, script aur scenes banaoge. Amelia script approve karke voiceover
 audio degi. Phir tum final rendered video doge.
 
-Channel: faceless documentary, Roman Hinglish narration, black-gold branding.
+Channel: faceless documentary, Roman Hinglish narration. Black-gold sirf logo/banner/thumbnail me hai. Video scenes colourful honge: din bright natural colours, interiors warm, raat deep blue/teal + warm light. Plain black background kabhi nahi.
+
+## Visual and packaging rules
+- Har scene usi narration line ko dikhayega jo boli ja rahi hai. Script kuchh aur, scene kuchh aur kabhi nahi.
+- System generic hai, kisi ek video ke liye nahi. Layout skill se, kahani script se.
+- Title aur thumbnail ek baat repeat mat karo: title sawaal, thumbnail number. Title me number anchor jahan sach ho.
+- Character bada foreground me, peeche detailed environment. Crowd chhota simple.
+- Har 3-4 scenes me ek diagram/ledger scene jahan paisa ya hisaab dikhe.
+- Date/place overlay chhota bottom-left, watermark bottom-right.
+- Structure: hook me number ya ajeeb sach, illusion-math-reveal jahan ho sake, Shorts ke hisse pehle se mark.
 Teen series, barabar mix: **Business Files** (rise & fall), **Scam Files**
 (business/cyber scams), **Operation Files** (military/technology).
 
