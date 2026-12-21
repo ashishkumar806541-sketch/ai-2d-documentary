@@ -119,3 +119,5 @@ Claude har scene ke liye Flow-ready prompts banayega, bilkul skill wale tareeke 
 7. User clips bhejegi, Claude voice sync, subtitles aur final render karega. Clip chhota pade to 0.7x slow ya loop, lamba pade to trim.
 8. Har scene usi narration line ko dikhayega jo boli ja rahi hai. Scenes colourful natural colours, plain black background kabhi nahi.
 - Ending CTA har video me: "Aisi hi interesting videos ke liye channel ko subscribe karna mat bhoolna." Teaser ke baad, aakhri scene me.
+- Final style block har image prompt ke aakhir me word-for-word: "2D cinematic documentary illustration, semi realistic characters, historical documentary animation style, hand drawn digital artwork, detailed environment, soft cinematic lighting, realistic proportions, muted colors, professional storytelling illustration, high quality animated documentary frame"
+- Flat cartoon kabhi nahi, 3D render kabhi nahi. Semi-realistic painterly 2D hi style hai.
