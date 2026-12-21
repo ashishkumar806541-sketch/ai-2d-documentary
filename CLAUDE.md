@@ -107,3 +107,14 @@ Project folder: `projects/<slug>/`, state `project.json` ke `status` me.
   English title + Hinglish delivery, Shorts discovery ke liye.
 - Paisa Decode: rupee/number anchor title, illusion→math→reveal, screen par
   ledger, sources + disclaimer, long video hi main product.
+
+## Google Flow scene workflow (pehli skill jaisa)
+Claude har scene ke liye Flow-ready prompts banayega, bilkul skill wale tareeke se:
+1. Script approve hone ke baad character profiles (sirf famous/historical persons ke liye face-matched, baaki generic), phir CONTINUE ka wait.
+2. Script ko timed scenes me todo: 10-second Veo 3.1 clip = 22-24 shabd narration. Har scene ek visual idea.
+3. Har scene ke liye: scene number, narration line, shot type, image prompt, motion prompt. Character naam BOLD, profile word-for-word repeat.
+4. Sizes sirf 16:9 (long) aur 9:16 (Shorts), user ki pick poori video me.
+5. Flow steps user ko batao: character reference "Portrait image of" se banao, rename karo, scene image me @ tag karo, phir Image to Video, Ingredients to Frames, Veo 3.1, 10 second, motion prompt paste karo.
+6. Clip fail ho to refresh-retry, phir naam ki jagah "main" likh kar retry.
+7. User clips bhejegi, Claude voice sync, subtitles aur final render karega. Clip chhota pade to 0.7x slow ya loop, lamba pade to trim.
+8. Har scene usi narration line ko dikhayega jo boli ja rahi hai. Scenes colourful natural colours, plain black background kabhi nahi.
