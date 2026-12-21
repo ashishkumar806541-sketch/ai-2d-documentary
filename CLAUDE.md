@@ -118,3 +118,4 @@ Claude har scene ke liye Flow-ready prompts banayega, bilkul skill wale tareeke 
 6. Clip fail ho to refresh-retry, phir naam ki jagah "main" likh kar retry.
 7. User clips bhejegi, Claude voice sync, subtitles aur final render karega. Clip chhota pade to 0.7x slow ya loop, lamba pade to trim.
 8. Har scene usi narration line ko dikhayega jo boli ja rahi hai. Scenes colourful natural colours, plain black background kabhi nahi.
+- Ending CTA har video me: "Aisi hi interesting videos ke liye channel ko subscribe karna mat bhoolna." Teaser ke baad, aakhri scene me.
