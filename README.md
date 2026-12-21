@@ -27,8 +27,8 @@ Chahiye: Python 3.10+, ffmpeg, Claude Code.
 ```powershell
 winget install Python.Python.3.12
 winget install Gyan.FFmpeg
-git clone https://github.com/ashishkumar806541-sketch/secretdoc33-video-factory.git
-cd secretdoc33-video-factory
+git clone https://github.com/ashishkumar806541-sketch/ai-2d-documentary.git
+cd ai-2d-documentary
 .\install.ps1
 claude
 ```
@@ -36,8 +36,8 @@ claude
 **macOS / Linux:**
 ```bash
 brew install python ffmpeg   # Linux: sudo apt install python3 python3-pip ffmpeg
-git clone https://github.com/ashishkumar806541-sketch/secretdoc33-video-factory.git
-cd secretdoc33-video-factory
+git clone https://github.com/ashishkumar806541-sketch/ai-2d-documentary.git
+cd ai-2d-documentary
 ./install.sh
 claude
 ```
