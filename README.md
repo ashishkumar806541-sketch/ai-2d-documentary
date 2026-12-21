@@ -83,8 +83,10 @@ projects/<slug>/
 Default render me **built-in animated motion graphics** aate hain: counter,
 ledger, chart, timeline, document stamp, comparison, route map, checklist —
 colourful 2D animation scenes me (black-gold sirf logo/banner/thumbnail), har scene me movement, Roman Hinglish
-subtitles ke saath. Ye Paisa Decode / Imagine How wale mechanism-explainer
-style ke liye bana hai.
+subtitles ke saath. Ye faceless 2D documentary format ke liye bana hai —
+Business, Scam aur Operation Files. Mechanism/ledger scenes tabhi aate hain
+jab script ki line unhe maange; har scene usi narration line ko dikhata hai
+jo boli ja rahi hai.
 
 Character-action wale AniDoc-style scenes chahiye hon to Claude har scene ke
 Google Flow prompts ready deta hai. Flow se clip bana kar
