@@ -121,3 +121,17 @@ Claude har scene ke liye Flow-ready prompts banayega, bilkul skill wale tareeke 
 - Ending CTA har video me: "Aisi hi interesting videos ke liye channel ko subscribe karna mat bhoolna." Teaser ke baad, aakhri scene me.
 - Final style block har image prompt ke aakhir me word-for-word: "2D cinematic documentary illustration, semi realistic characters, historical documentary animation style, hand drawn digital artwork, detailed environment, soft cinematic lighting, realistic proportions, muted colors, professional storytelling illustration, high quality animated documentary frame"
 - Flat cartoon kabhi nahi, 3D render kabhi nahi. Semi-realistic painterly 2D hi style hai.
+
+## Master workflow (dono course files ke hisaab se, SecretDoc 33 rules ke saath)
+Input: Amelia sirf topic, length, size degi.
+1. Research real sources se, source links, confirm nahi hua mark karo.
+2. Script length ke hisaab se (155 shabd/minute), hook date/jagah/detail pehle 3 sentences, har 90-120 sec naya revelation, curiosity gap, ending CTA: "Aisi hi interesting videos ke liye channel ko subscribe karna mat bhoolna."
+3. Amelia script finalize kare, tabhi aage.
+4. Character ho to character prompts pehle (famous face-matched, baaki generic), CONTINUE wait. Na ho to seedha scenes.
+5. Scene-by-scene prompts 20 ke batch me. Har scene: Scene Text (8 sec=18-20 shabd, 10 sec=22-24 shabd), Shot Type, Image Prompt, uske neeche Animation Prompt (ek sentence, movement only).
+6. Style block har image prompt me word-for-word: "2D cinematic documentary illustration, semi realistic characters, historical documentary animation style, hand drawn digital artwork, detailed environment, soft cinematic lighting, realistic proportions, muted colors, professional storytelling illustration, high quality animated documentary frame"
+7. Output sirf semi-realistic 2D documentary. 3D kabhi nahi, flat cartoon kabhi nahi, aadha-3D kabhi nahi.
+8. Era script ke time ka: 1971 purana, 2025 modern. Style ek, duniya time ki.
+9. Scenes colourful natural, plain black kabhi nahi. Black-gold sirf logo/banner/thumbnail.
+10. Flow clips, voice sync, subtitles, thumbnail, SEO pack, upload sirf Amelia ki haan ke baad.
+Roman Hinglish, Devanagari kabhi nahi. Dusre channel ki identity copy nahi.
